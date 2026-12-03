@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 02 Dec 2026 17:01:00 +0000",
+      "synopsis": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "theme": "AI General",
+      "category": "ai-business",
+      "fetched_at": "2026-12-03T05:46:27.301705"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 02 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-03T05:46:27.301727"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "synopsis": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-03T05:46:27.301744"
+    },
+    {
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Technology Review - AI",
@@ -8,7 +38,7 @@
       "synopsis": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2026-12-02T00:34:59.055854"
+      "fetched_at": "2026-12-03T05:46:27.301760"
     },
     {
       "title": "The Download: AI’s impacts on cryptography and medicine",
@@ -18,89 +48,9 @@
       "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-02T00:34:59.055873"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 01 Dec 2026 13:00:00 +0000",
-      "synopsis": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-02T00:34:59.055884"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "synopsis": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-02T00:34:59.055893"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 01 Dec 2026 10:25:16 +0000",
-      "synopsis": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-02T00:34:59.055905"
-    },
-    {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "source": "ArXiv AI",
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2611.35062v1 Announce Type: new  Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requi",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-02T00:35:00.968335"
-    },
-    {
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "source": "ArXiv AI",
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2611.35069v1 Announce Type: new  Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period",
-      "theme": "AI General",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-02T00:35:00.968402"
-    },
-    {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "source": "ArXiv AI",
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2611.35150v1 Announce Type: new  Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, ind",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-02T00:35:00.968416"
-    },
-    {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source": "ArXiv AI",
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2611.35156v1 Announce Type: new  Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the p",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-02T00:35:00.968425"
-    },
-    {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "source": "ArXiv AI",
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2611.35158v1 Announce Type: new  Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfac",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-02T00:35:00.968434"
+      "fetched_at": "2026-12-03T05:46:27.301771"
     }
   ],
-  "last_updated": "2026-12-02T00:35:01.015078",
-  "total_count": 10
+  "last_updated": "2026-12-03T05:46:29.261064",
+  "total_count": 5
 }
