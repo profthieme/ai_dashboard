@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 08 Dec 2026 15:54:39 +0000",
+      "synopsis": "<figure class=\"wp-block-embed is-type-video is-provider-vimeo wp-block-embed-vimeo wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">  </div></figure>",
+      "theme": "AI General",
+      "category": "ai-business",
+      "fetched_at": "2026-12-08T17:19:44.058456"
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 08 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-08T17:19:44.058479"
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 08 Dec 2026 09:40:15 +0000",
+      "synopsis": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-08T17:19:44.058492"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review - AI",
+      "date": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "synopsis": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-08T17:19:44.058502"
+    },
+    {
       "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
       "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
       "source": "MIT Technology Review - AI",
@@ -8,99 +48,9 @@
       "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-07T17:43:10.713806"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 07 Dec 2026 11:21:08 +0000",
-      "synopsis": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-07T17:43:10.713822"
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "ArXiv AI",
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.06323v1 Announce Type: new  Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-07T17:43:12.116978"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "ArXiv AI",
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.06327v1 Announce Type: new  Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation",
-      "theme": "AI General",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-07T17:43:12.117006"
-    },
-    {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "ArXiv AI",
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.06334v1 Announce Type: new  Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-07T17:43:12.117014"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "ArXiv AI",
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.06341v1 Announce Type: new  Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-07T17:43:12.117021"
-    },
-    {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "source": "ArXiv AI",
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.06345v1 Announce Type: new  Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of obse",
-      "theme": "AI General",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-07T17:43:12.117034"
-    },
-    {
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 04 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of spac",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-07T17:43:10.713881"
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "synopsis": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-07T17:43:10.713892"
-    },
-    {
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "synopsis": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-07T17:43:10.713900"
+      "fetched_at": "2026-12-08T17:19:44.058511"
     }
   ],
-  "last_updated": "2026-12-07T17:43:12.193908",
-  "total_count": 10
+  "last_updated": "2026-12-08T17:19:45.689868",
+  "total_count": 5
 }
