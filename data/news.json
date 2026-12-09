@@ -1,6 +1,96 @@
 {
   "articles": [
     {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 09 Dec 2026 14:54:05 +0000",
+      "synopsis": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-09T19:31:56.047157"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 09 Dec 2026 14:22:13 +0000",
+      "synopsis": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "theme": "AI + Higher Ed",
+      "category": "ai-business",
+      "fetched_at": "2026-12-09T19:31:56.047181"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 09 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-09T19:31:56.047195"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "ArXiv AI",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.11759v1 Announce Type: new  Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-09T19:31:57.596053"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "ArXiv AI",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.11765v1 Announce Type: new  Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-09T19:31:57.596073"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "ArXiv AI",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.11766v1 Announce Type: new  Abstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operation",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-09T19:31:57.596083"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "ArXiv AI",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.11771v1 Announce Type: new  Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-09T19:31:57.596093"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "ArXiv AI",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.11820v1 Announce Type: new  Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+      "theme": "AI General",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-09T19:31:57.596113"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "synopsis": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-09T19:31:56.047208"
+    },
+    {
       "title": "Energy Systems for the Future",
       "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
       "source": "MIT Technology Review - AI",
@@ -8,49 +98,9 @@
       "synopsis": "<figure class=\"wp-block-embed is-type-video is-provider-vimeo wp-block-embed-vimeo wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">  </div></figure>",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-08T17:19:44.058456"
-    },
-    {
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 08 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-08T17:19:44.058479"
-    },
-    {
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 08 Dec 2026 09:40:15 +0000",
-      "synopsis": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-08T17:19:44.058492"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "synopsis": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-08T17:19:44.058502"
-    },
-    {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 07 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-08T17:19:44.058511"
+      "fetched_at": "2026-12-09T19:31:56.047229"
     }
   ],
-  "last_updated": "2026-12-08T17:19:45.689868",
-  "total_count": 5
+  "last_updated": "2026-12-09T19:31:57.629882",
+  "total_count": 10
 }
