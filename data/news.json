@@ -8,7 +8,7 @@
       "synopsis": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-09T19:31:56.047157"
+      "fetched_at": "2026-12-10T21:31:22.170884"
     },
     {
       "title": "Fraud prevention as a catalyst for growth",
@@ -18,89 +18,89 @@
       "synopsis": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2026-12-09T19:31:56.047181"
+      "fetched_at": "2026-12-10T21:31:22.170897"
     },
     {
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 09 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
+      "date": "Thu, 10 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-09T19:31:56.047195"
+      "fetched_at": "2026-12-10T21:31:22.170848"
     },
     {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "source": "MIT Technology Review - AI",
+      "date": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "synopsis": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-10T21:31:22.170864"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source": "MIT Technology Review - AI",
+      "date": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "synopsis": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Gr",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-10T21:31:22.170875"
+    },
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
       "source": "ArXiv AI",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.11759v1 Announce Type: new  Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
+      "date": "Thu, 10 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.13797v1 Announce Type: new  Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Mois",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-09T19:31:57.596053"
+      "fetched_at": "2026-12-10T21:31:24.059510"
     },
     {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
       "source": "ArXiv AI",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.11765v1 Announce Type: new  Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-09T19:31:57.596073"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "source": "ArXiv AI",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.11766v1 Announce Type: new  Abstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operation",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-09T19:31:57.596083"
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "source": "ArXiv AI",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.11771v1 Announce Type: new  Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-09T19:31:57.596093"
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "source": "ArXiv AI",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.11820v1 Announce Type: new  Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+      "date": "Thu, 10 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.13798v1 Announce Type: new  Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computatio",
       "theme": "AI General",
       "category": "ai-tech",
-      "fetched_at": "2026-12-09T19:31:57.596113"
+      "fetched_at": "2026-12-10T21:31:24.059537"
     },
     {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "synopsis": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "ArXiv AI",
+      "date": "Thu, 10 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.13814v1 Announce Type: new  Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniq",
+      "theme": "AI Technology",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-10T21:31:24.059550"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "ArXiv AI",
+      "date": "Thu, 10 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.13878v1 Announce Type: new  Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes",
       "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-09T19:31:56.047208"
+      "category": "ai-tech",
+      "fetched_at": "2026-12-10T21:31:24.059556"
     },
     {
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 08 Dec 2026 15:54:39 +0000",
-      "synopsis": "<figure class=\"wp-block-embed is-type-video is-provider-vimeo wp-block-embed-vimeo wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">  </div></figure>",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "ArXiv AI",
+      "date": "Thu, 10 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.13894v1 Announce Type: new  Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human ove",
       "theme": "AI General",
-      "category": "ai-business",
-      "fetched_at": "2026-12-09T19:31:56.047229"
+      "category": "ai-tech",
+      "fetched_at": "2026-12-10T21:31:24.059569"
     }
   ],
-  "last_updated": "2026-12-09T19:31:57.629882",
+  "last_updated": "2026-12-10T21:31:24.100041",
   "total_count": 10
 }
