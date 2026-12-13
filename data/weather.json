@@ -1,12 +1,12 @@
 {
-  "dateutc": 1797075360000,
-  "baromrelin": 29.82,
-  "baromabsin": 29.81,
-  "tempinf": 66.9,
-  "humidityin": 37,
-  "feelsLikein": 66.9,
-  "dewPointin": 39.8,
-  "lastRain": "2026-12-06T19:20:00.000Z",
+  "dateutc": 1797132780000,
+  "baromrelin": 29.73,
+  "baromabsin": 29.72,
+  "tempinf": 69.3,
+  "humidityin": 43,
+  "feelsLikein": 68,
+  "dewPointin": 45.8,
+  "lastRain": "2026-12-12T23:16:00.000Z",
   "tz": "America/Chicago",
-  "date": "2026-12-12T11:36:00.000Z"
+  "date": "2026-12-13T03:33:00.000Z"
 }
