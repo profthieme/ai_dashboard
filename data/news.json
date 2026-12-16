@@ -1,14 +1,84 @@
 {
   "articles": [
     {
-      "title": "The AI clone economy",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 15 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-16T01:40:12.023089"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review - AI",
+      "date": "Tue, 15 Dec 2026 08:24:23 +0000",
+      "synopsis": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-16T01:40:12.023105"
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "ArXiv AI",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.19048v1 Announce Type: new  Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accur",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T01:40:13.984926"
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "ArXiv AI",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.19057v1 Announce Type: new  Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopenin",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T01:40:13.984944"
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "ArXiv AI",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.19067v1 Announce Type: new  Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T01:40:13.984953"
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "ArXiv AI",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.19157v1 Announce Type: new  Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation partic",
+      "theme": "AI General",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T01:40:13.984971"
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "ArXiv AI",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.19200v1 Announce Type: new  Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T01:40:13.984978"
+    },
+    {
+      "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "MIT Technology Review - AI",
       "date": "Mon, 14 Dec 2026 18:07:49 +0000",
       "synopsis": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-14T23:42:58.510009"
+      "fetched_at": "2026-12-16T01:40:12.023116"
     },
     {
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -18,7 +88,7 @@
       "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-14T23:42:58.510032"
+      "fetched_at": "2026-12-16T01:40:12.023123"
     },
     {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -28,79 +98,9 @@
       "synopsis": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-14T23:42:58.510046"
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "source": "ArXiv AI",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.17398v1 Announce Type: new  Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-14T23:43:00.385220"
-    },
-    {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "source": "ArXiv AI",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.17405v1 Announce Type: new  Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic f",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-14T23:43:00.385237"
-    },
-    {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "source": "ArXiv AI",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.17422v1 Announce Type: new  Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experime",
-      "theme": "AI General",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-14T23:43:00.385259"
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "source": "ArXiv AI",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.17425v1 Announce Type: new  Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hyp",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-14T23:43:00.385268"
-    },
-    {
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "source": "ArXiv AI",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.17446v1 Announce Type: new  Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technolo",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-14T23:43:00.385277"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 11 Dec 2026 18:23:07 +0000",
-      "synopsis": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
-      "theme": "AI General",
-      "category": "ai-business",
-      "fetched_at": "2026-12-14T23:42:58.510070"
-    },
-    {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 11 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-14T23:42:58.510083"
+      "fetched_at": "2026-12-16T01:40:12.023132"
     }
   ],
-  "last_updated": "2026-12-14T23:43:00.419761",
+  "last_updated": "2026-12-16T01:40:14.026919",
   "total_count": 10
 }
