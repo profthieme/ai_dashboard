@@ -1,106 +1,106 @@
 {
   "articles": [
     {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "source": "MIT Technology Review - AI",
-      "date": "Tue, 15 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
+      "date": "Wed, 16 Dec 2026 14:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T01:40:12.023089"
+      "fetched_at": "2026-12-16T16:24:33.090114"
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "source": "MIT Technology Review - AI",
-      "date": "Tue, 15 Dec 2026 08:24:23 +0000",
-      "synopsis": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "date": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "synopsis": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+      "theme": "AI General",
+      "category": "ai-business",
+      "fetched_at": "2026-12-16T16:24:33.090146"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "synopsis": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T01:40:12.023105"
+      "fetched_at": "2026-12-16T16:24:33.090156"
     },
     {
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2612.19048",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "synopsis": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-16T16:24:33.090165"
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "synopsis": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-16T16:24:33.090176"
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
       "source": "ArXiv AI",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.19048v1 Announce Type: new  Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accur",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.22966v1 Announce Type: new  Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T01:40:13.984926"
+      "fetched_at": "2026-12-16T16:24:35.420436"
     },
     {
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "url": "https://arxiv.org/abs/2612.19057",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://arxiv.org/abs/2612.22969",
       "source": "ArXiv AI",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.19057v1 Announce Type: new  Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopenin",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-16T01:40:13.984944"
-    },
-    {
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "source": "ArXiv AI",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.19067v1 Announce Type: new  Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-16T01:40:13.984953"
-    },
-    {
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "url": "https://arxiv.org/abs/2612.19157",
-      "source": "ArXiv AI",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.19157v1 Announce Type: new  Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation partic",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.22969v1 Announce Type: new  Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repl",
       "theme": "AI General",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T01:40:13.984971"
+      "fetched_at": "2026-12-16T16:24:35.420465"
     },
     {
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "url": "https://arxiv.org/abs/2612.19200",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "url": "https://arxiv.org/abs/2612.22981",
       "source": "ArXiv AI",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.19200v1 Announce Type: new  Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.22981v1 Announce Type: new  Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T01:40:13.984978"
+      "fetched_at": "2026-12-16T16:24:35.420474"
     },
     {
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 14 Dec 2026 18:07:49 +0000",
-      "synopsis": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "ArXiv AI",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.22994v1 Announce Type: new  Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural la",
       "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-16T01:40:12.023116"
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T16:24:35.420482"
     },
     {
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 14 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "source": "ArXiv AI",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.22997v1 Announce Type: new  Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task diffic",
       "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-16T01:40:12.023123"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 14 Dec 2026 10:00:00 +0000",
-      "synopsis": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-16T01:40:12.023132"
+      "category": "ai-tech",
+      "fetched_at": "2026-12-16T16:24:35.420491"
     }
   ],
-  "last_updated": "2026-12-16T01:40:14.026919",
+  "last_updated": "2026-12-16T16:24:35.475020",
   "total_count": 10
 }
