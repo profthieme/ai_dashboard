@@ -8,7 +8,7 @@
       "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T16:24:33.090114"
+      "fetched_at": "2026-12-17T11:59:20.507704"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
@@ -18,7 +18,7 @@
       "synopsis": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T16:24:33.090146"
+      "fetched_at": "2026-12-17T11:59:20.507720"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
@@ -28,79 +28,79 @@
       "synopsis": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T16:24:33.090156"
+      "fetched_at": "2026-12-17T11:59:20.507726"
     },
     {
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "synopsis": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "synopsis": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T16:24:33.090165"
+      "fetched_at": "2026-12-17T11:59:20.507684"
     },
     {
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "synopsis": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
+      "date": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "synopsis": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-16T16:24:33.090176"
+      "fetched_at": "2026-12-17T11:59:20.507697"
     },
     {
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "url": "https://arxiv.org/abs/2612.22966",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
       "source": "ArXiv AI",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.22966v1 Announce Type: new  Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.25152v1 Announce Type: new  Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph in",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T16:24:35.420436"
+      "fetched_at": "2026-12-17T11:59:22.164620"
     },
     {
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "url": "https://arxiv.org/abs/2612.22969",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
       "source": "ArXiv AI",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.22969v1 Announce Type: new  Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repl",
-      "theme": "AI General",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-16T16:24:35.420465"
-    },
-    {
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "source": "ArXiv AI",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.22981v1 Announce Type: new  Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.25160v1 Announce Type: new  Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted pro",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T16:24:35.420474"
+      "fetched_at": "2026-12-17T11:59:22.164640"
     },
     {
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "url": "https://arxiv.org/abs/2612.22994",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
       "source": "ArXiv AI",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.22994v1 Announce Type: new  Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural la",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.25177v1 Announce Type: new  Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationsh",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T16:24:35.420482"
+      "fetched_at": "2026-12-17T11:59:22.164647"
     },
     {
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "url": "https://arxiv.org/abs/2612.22997",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
       "source": "ArXiv AI",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.22997v1 Announce Type: new  Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task diffic",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.25198v1 Announce Type: new  Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchica",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-16T16:24:35.420491"
+      "fetched_at": "2026-12-17T11:59:22.164652"
+    },
+    {
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "ArXiv AI",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.25217v1 Announce Type: new  Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical perfor",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-17T11:59:22.164658"
     }
   ],
-  "last_updated": "2026-12-16T16:24:35.475020",
+  "last_updated": "2026-12-17T11:59:22.218765",
   "total_count": 10
 }
