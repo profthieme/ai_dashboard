@@ -1,34 +1,24 @@
 {
   "articles": [
     {
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 16 Dec 2026 14:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-17T11:59:20.507704"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review - AI",
-      "date": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "synopsis": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+      "date": "Thu, 17 Dec 2026 18:30:17 +0000",
+      "synopsis": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-17T11:59:20.507720"
+      "fetched_at": "2026-12-18T11:41:47.570741"
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 16 Dec 2026 13:30:00 +0000",
-      "synopsis": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "date": "Thu, 17 Dec 2026 13:10:00 +0000",
+      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-17T11:59:20.507726"
+      "fetched_at": "2026-12-18T11:41:47.570750"
     },
     {
       "title": "Why is the world so worried about China’s control of rare earths?",
@@ -38,69 +28,79 @@
       "synopsis": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-17T11:59:20.507684"
+      "fetched_at": "2026-12-18T11:41:47.570758"
     },
     {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "title": "Why people aren’t always onboard with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "source": "MIT Technology Review - AI",
-      "date": "Thu, 17 Dec 2026 09:40:09 +0000",
-      "synopsis": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "synopsis": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
+      "theme": "AI General",
+      "category": "ai-business",
+      "fetched_at": "2026-12-18T11:41:47.570710"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Technology Review - AI",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "synopsis": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Met",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-17T11:59:20.507697"
+      "fetched_at": "2026-12-18T11:41:47.570724"
     },
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
       "source": "ArXiv AI",
-      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.25152v1 Announce Type: new  Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph in",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.27260v1 Announce Type: new  Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objec",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-17T11:59:22.164620"
+      "fetched_at": "2026-12-18T11:41:49.545311"
     },
     {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
       "source": "ArXiv AI",
-      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.25160v1 Announce Type: new  Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted pro",
-      "theme": "AI + Business",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.27282v1 Announce Type: new  Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evalu",
+      "theme": "AI General",
       "category": "ai-tech",
-      "fetched_at": "2026-12-17T11:59:22.164640"
+      "fetched_at": "2026-12-18T11:41:49.545336"
     },
     {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
       "source": "ArXiv AI",
-      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.25177v1 Announce Type: new  Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationsh",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.27320v1 Announce Type: new  Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-17T11:59:22.164647"
+      "fetched_at": "2026-12-18T11:41:49.545343"
     },
     {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
       "source": "ArXiv AI",
-      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.25198v1 Announce Type: new  Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchica",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.27331v1 Announce Type: new  Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolvin",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-17T11:59:22.164652"
+      "fetched_at": "2026-12-18T11:41:49.545350"
     },
     {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
       "source": "ArXiv AI",
-      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.25217v1 Announce Type: new  Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical perfor",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.27408v1 Announce Type: new  Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, a",
       "theme": "AI + Business",
       "category": "ai-tech",
-      "fetched_at": "2026-12-17T11:59:22.164658"
+      "fetched_at": "2026-12-18T11:41:49.545358"
     }
   ],
-  "last_updated": "2026-12-17T11:59:22.218765",
+  "last_updated": "2026-12-18T11:41:49.590638",
   "total_count": 10
 }
