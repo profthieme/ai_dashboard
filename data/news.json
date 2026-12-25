@@ -8,7 +8,7 @@
       "synopsis": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-24T12:53:24.203591"
+      "fetched_at": "2026-12-25T12:44:49.692278"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -18,7 +18,7 @@
       "synopsis": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2026-12-24T12:53:24.203612"
+      "fetched_at": "2026-12-25T12:44:49.692298"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -28,17 +28,7 @@
       "synopsis": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-24T12:53:24.203636"
-    },
-    {
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "source": "MIT Technology Review - AI",
-      "date": "Wed, 23 Dec 2026 13:10:00 +0000",
-      "synopsis": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-24T12:53:24.203648"
+      "fetched_at": "2026-12-25T12:44:49.692321"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -48,9 +38,69 @@
       "synopsis": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-24T12:53:24.203570"
+      "fetched_at": "2026-12-25T12:44:49.692264"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review - AI",
+      "date": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "synopsis": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-25T12:44:49.692241"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "ArXiv AI",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.37768v1 Announce Type: new  Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-25T12:44:51.715808"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "ArXiv AI",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.37838v1 Announce Type: new  Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an age",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-25T12:44:51.715827"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "ArXiv AI",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.37840v1 Announce Type: new  Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration,",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-25T12:44:51.715836"
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "ArXiv AI",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.37875v1 Announce Type: new  Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-sp",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-25T12:44:51.715845"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "ArXiv AI",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.37879v1 Announce Type: new  Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, pro",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-25T12:44:51.715853"
     }
   ],
-  "last_updated": "2026-12-24T12:53:26.046099",
-  "total_count": 5
+  "last_updated": "2026-12-25T12:44:51.781497",
+  "total_count": 10
 }
