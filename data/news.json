@@ -8,7 +8,7 @@
       "synopsis": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-25T12:44:49.692278"
+      "fetched_at": "2026-12-26T12:01:11.772678"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -18,7 +18,7 @@
       "synopsis": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2026-12-25T12:44:49.692298"
+      "fetched_at": "2026-12-26T12:01:11.772699"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -28,7 +28,7 @@
       "synopsis": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-25T12:44:49.692321"
+      "fetched_at": "2026-12-26T12:01:11.772721"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -38,7 +38,57 @@
       "synopsis": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-25T12:44:49.692264"
+      "fetched_at": "2026-12-26T12:01:11.772664"
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "ArXiv AI",
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.39780v1 Announce Type: new  Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contr",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-26T12:01:23.598395"
+    },
+    {
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "ArXiv AI",
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.39815v1 Announce Type: new  Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creatin",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-26T12:01:23.598414"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "ArXiv AI",
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.39824v1 Announce Type: new  Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyp",
+      "theme": "AI Technology",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-26T12:01:23.598434"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "ArXiv AI",
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.39826v1 Announce Type: new  Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM)",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-26T12:01:23.598444"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "ArXiv AI",
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "synopsis": "arXiv:2612.39836v1 Announce Type: new  Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whet",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2026-12-26T12:01:23.598452"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -48,59 +98,9 @@
       "synopsis": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-25T12:44:49.692241"
-    },
-    {
-      "title": "(Why) Are AI Models Dishonest?",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "source": "ArXiv AI",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.37768v1 Announce Type: new  Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-25T12:44:51.715808"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "source": "ArXiv AI",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.37838v1 Announce Type: new  Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an age",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-25T12:44:51.715827"
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "source": "ArXiv AI",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.37840v1 Announce Type: new  Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration,",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-25T12:44:51.715836"
-    },
-    {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "source": "ArXiv AI",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.37875v1 Announce Type: new  Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-sp",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-25T12:44:51.715845"
-    },
-    {
-      "title": "Rethinking Abstraction in AI",
-      "url": "https://arxiv.org/abs/2612.37879",
-      "source": "ArXiv AI",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "synopsis": "arXiv:2612.37879v1 Announce Type: new  Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, pro",
-      "theme": "AI + Business",
-      "category": "ai-tech",
-      "fetched_at": "2026-12-25T12:44:51.715853"
+      "fetched_at": "2026-12-26T12:01:11.772642"
     }
   ],
-  "last_updated": "2026-12-25T12:44:51.781497",
+  "last_updated": "2026-12-26T12:01:23.654890",
   "total_count": 10
 }
