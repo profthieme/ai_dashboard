@@ -1,24 +1,24 @@
 {
   "articles": [
     {
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "source": "MIT Technology Review - AI",
-      "date": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "synopsis": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+      "date": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "synopsis": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-28T14:58:02.824796"
+      "fetched_at": "2026-12-29T14:06:03.966422"
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "source": "MIT Technology Review - AI",
-      "date": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "synopsis": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "date": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "synopsis": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-28T14:58:02.824786"
+      "fetched_at": "2026-12-29T14:06:03.966441"
     },
     {
       "title": "This invisible light could make indoor air safer",
@@ -28,7 +28,7 @@
       "synopsis": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-28T14:58:02.824729"
+      "fetched_at": "2026-12-29T14:06:03.966452"
     },
     {
       "title": "What’s next in space for 2027",
@@ -38,7 +38,7 @@
       "synopsis": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-28T14:58:02.824765"
+      "fetched_at": "2026-12-29T14:06:03.966474"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -48,9 +48,9 @@
       "synopsis": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-28T14:58:02.824775"
+      "fetched_at": "2026-12-29T14:06:03.966482"
     }
   ],
-  "last_updated": "2026-12-28T14:58:04.438083",
+  "last_updated": "2026-12-29T14:06:05.685211",
   "total_count": 5
 }
