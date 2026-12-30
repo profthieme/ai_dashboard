@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "synopsis": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2026-12-30T13:16:43.848386"
+    },
+    {
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "synopsis": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable",
+      "theme": "AI General",
+      "category": "ai-business",
+      "fetched_at": "2026-12-30T13:16:43.848422"
+    },
+    {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Technology Review - AI",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "synopsis": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
+      "theme": "AI + Higher Ed",
+      "category": "ai-business",
+      "fetched_at": "2026-12-30T13:16:43.848438"
+    },
+    {
       "title": "How will we know when we’ve found life beyond Earth?",
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "source": "MIT Technology Review - AI",
@@ -8,7 +38,7 @@
       "synopsis": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-29T14:06:03.966422"
+      "fetched_at": "2026-12-30T13:16:43.848449"
     },
     {
       "title": "Four predictions for cybersecurity in 2027",
@@ -18,39 +48,9 @@
       "synopsis": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-29T14:06:03.966441"
-    },
-    {
-      "title": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "synopsis": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-29T14:06:03.966452"
-    },
-    {
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Technology Review - AI",
-      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "synopsis": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
-      "theme": "AI General",
-      "category": "ai-business",
-      "fetched_at": "2026-12-29T14:06:03.966474"
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "source": "MIT Technology Review - AI",
-      "date": "Fri, 25 Dec 2026 10:00:00 +0000",
-      "synopsis": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-29T14:06:03.966482"
+      "fetched_at": "2026-12-30T13:16:43.848460"
     }
   ],
-  "last_updated": "2026-12-29T14:06:05.685211",
+  "last_updated": "2026-12-30T13:16:45.288542",
   "total_count": 5
 }
