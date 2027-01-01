@@ -8,7 +8,7 @@
       "synopsis": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2026-12-31T13:35:21.628895"
+      "fetched_at": "2027-01-01T14:02:55.035044"
     },
     {
       "title": "Here are the climate highs and lows of 2026",
@@ -18,7 +18,7 @@
       "synopsis": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-31T13:35:21.628912"
+      "fetched_at": "2027-01-01T14:02:55.035066"
     },
     {
       "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
@@ -28,17 +28,7 @@
       "synopsis": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2026-12-31T13:35:21.628922"
-    },
-    {
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "source": "MIT Technology Review - AI",
-      "date": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "synopsis": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
-      "theme": "AI + Business",
-      "category": "ai-business",
-      "fetched_at": "2026-12-31T13:35:21.628930"
+      "fetched_at": "2027-01-01T14:02:55.035080"
     },
     {
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -48,9 +38,19 @@
       "synopsis": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2026-12-31T13:35:21.628878"
+      "fetched_at": "2027-01-01T14:02:55.035030"
+    },
+    {
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review - AI",
+      "date": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "synopsis": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#823",
+      "theme": "AI + Business",
+      "category": "ai-business",
+      "fetched_at": "2027-01-01T14:02:55.034994"
     }
   ],
-  "last_updated": "2026-12-31T13:35:23.343636",
+  "last_updated": "2027-01-01T14:02:56.423448",
   "total_count": 5
 }
