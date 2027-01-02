@@ -8,7 +8,7 @@
       "synopsis": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2027-01-01T14:02:55.035044"
+      "fetched_at": "2027-01-02T12:43:27.384844"
     },
     {
       "title": "Here are the climate highs and lows of 2026",
@@ -18,7 +18,7 @@
       "synopsis": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2027-01-01T14:02:55.035066"
+      "fetched_at": "2027-01-02T12:43:27.384855"
     },
     {
       "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
@@ -28,7 +28,7 @@
       "synopsis": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
       "theme": "AI + Higher Ed",
       "category": "ai-business",
-      "fetched_at": "2027-01-01T14:02:55.035080"
+      "fetched_at": "2027-01-02T12:43:27.384862"
     },
     {
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -38,7 +38,57 @@
       "synopsis": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
       "theme": "AI General",
       "category": "ai-business",
-      "fetched_at": "2027-01-01T14:02:55.035030"
+      "fetched_at": "2027-01-02T12:43:27.384836"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "ArXiv AI",
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "synopsis": "arXiv:2612.49216v1 Announce Type: new  Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabula",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2027-01-02T12:43:28.629868"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "ArXiv AI",
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "synopsis": "arXiv:2612.49247v1 Announce Type: new  Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the",
+      "theme": "AI + Business",
+      "category": "ai-tech",
+      "fetched_at": "2027-01-02T12:43:28.629879"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "ArXiv AI",
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "synopsis": "arXiv:2612.49257v1 Announce Type: new  Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We d",
+      "theme": "AI General",
+      "category": "ai-tech",
+      "fetched_at": "2027-01-02T12:43:28.629890"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "ArXiv AI",
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "synopsis": "arXiv:2612.49295v1 Announce Type: new  Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four r",
+      "theme": "AI General",
+      "category": "ai-tech",
+      "fetched_at": "2027-01-02T12:43:28.629900"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "ArXiv AI",
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "synopsis": "arXiv:2612.49305v1 Announce Type: new  Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive act",
+      "theme": "AI General",
+      "category": "ai-tech",
+      "fetched_at": "2027-01-02T12:43:28.629910"
     },
     {
       "title": "Until breathing feels good",
@@ -48,9 +98,9 @@
       "synopsis": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#823",
       "theme": "AI + Business",
       "category": "ai-business",
-      "fetched_at": "2027-01-01T14:02:55.034994"
+      "fetched_at": "2027-01-02T12:43:27.384817"
     }
   ],
-  "last_updated": "2027-01-01T14:02:56.423448",
-  "total_count": 5
+  "last_updated": "2027-01-02T12:43:28.683674",
+  "total_count": 10
 }
